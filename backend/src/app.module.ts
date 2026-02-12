@@ -5,6 +5,7 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { User, Category, Task, Tag, AiInteraction, Setting } from './entities';
 import { TasksModule, CategoriesModule, SettingsModule, AiModule } from './modules';
+import { AuthModule } from './modules/auth/auth.module';
 
 @Module({
   imports: [
@@ -35,6 +36,7 @@ import { TasksModule, CategoriesModule, SettingsModule, AiModule } from './modul
     CategoriesModule,
     SettingsModule,
     AiModule,
+    AuthModule,
   ],
   controllers: [AppController],
   providers: [AppService],
