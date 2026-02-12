@@ -1,0 +1,49 @@
+# 久记项目 - Git配置模板
+# 配置日期：2026年2月12日
+
+[user]
+    # 用户的GitHub账号信息
+    # 用户名将在配置时从GitHub获取
+    name = YOUR_GITHUB_USERNAME
+    email = YOUR_GITHUB_EMAIL
+    
+[core]
+    editor = code --wait
+    autocrlf = input
+    
+[init]
+    defaultBranch = main
+    
+[push]
+    default = simple
+    
+[pull]
+    rebase = false
+    
+[color]
+    ui = auto
+    
+[alias]
+    st = status
+    co = checkout
+    br = branch
+    ci = commit
+    lg = log --oneline --graph --decorate
+    
+# 大文件处理
+[lfs]
+    required = true
+
+# 合并工具
+[merge]
+    tool = vscode
+    
+[mergetool "vscode"]
+    cmd = code --wait $MERGED
+    
+# 差异工具
+[diff]
+    tool = vscode
+    
+[difftool "vscode"]
+    cmd = code --wait --diff $LOCAL $REMOTE
